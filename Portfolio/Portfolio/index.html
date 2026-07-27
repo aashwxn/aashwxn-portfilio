@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Ashwin | AI & Full Stack Developer</title>
+<meta name="description" content="Ashwin — AI & Full Stack Developer. B.E Artificial Intelligence & Machine Learning student building AI applications, web applications and automation systems." />
+<meta name="keywords" content="Ashwin, AI Developer, Full Stack Developer, Machine Learning, Portfolio, Web Developer, AIML" />
+<meta name="author" content="Ashwin" />
+<meta name="robots" content="index, follow" />
+
+<!-- Open Graph -->
+<meta property="og:title" content="Ashwin | AI & Full Stack Developer" />
+<meta property="og:description" content="AI & Full Stack Developer crafting intelligent applications and modern web experiences." />
+<meta property="og:type" content="website" />
+<meta property="og:image" content="assets/images/profile.png" />
+
+<link rel="icon" type="image/x-icon" href="favicon.ico" />
+
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Sora:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+<!-- AOS -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+
+<!-- Styles -->
+<link rel="stylesheet" href="css/style.css" />
+<link rel="stylesheet" href="css/animations.css" />
+<link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+<!-- ================= LOADER ================= -->
+<div id="loader">
+  <div class="loader-inner">
+    <div class="loader-logo">A<span>.</span></div>
+    <div class="loader-bar"><div class="loader-progress" id="loaderProgress"></div></div>
+    <div class="loader-text">Loading experience<span class="dots"><span>.</span><span>.</span><span>.</span></span></div>
+  </div>
+</div>
+
+<!-- ================= CUSTOM CURSOR ================= -->
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-outline" id="cursorOutline"></div>
+
+<!-- ================= SCROLL PROGRESS ================= -->
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<!-- ================= BACKGROUND CANVASES ================= -->
+<canvas id="bg-canvas"></canvas>
+<div id="particles-js"></div>
+<div class="bg-blobs">
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+  <div class="blob blob-3"></div>
+</div>
+<div class="bg-grid"></div>
+<div class="mouse-spotlight" id="mouseSpotlight"></div>
+
+<!-- ================= NAVBAR ================= -->
+<header class="navbar" id="navbar">
+  <nav class="nav-container">
+    <a href="#home" class="logo">Ashwin<span>.dev</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" class="nav-link active-link">Home</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#education" class="nav-link">Education</a></li>
+      <li><a href="#skills" class="nav-link">Skills</a></li>
+      <li><a href="#projects" class="nav-link">Projects</a></li>
+      <li><a href="#experience" class="nav-link">Experience</a></li>
+      <li><a href="#services" class="nav-link">Services</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <div class="live-clock" id="liveClock">00:00:00</div>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+</header>
+
+<!-- ================= HOME / HERO ================= -->
+<section id="home" class="hero">
+  <div class="hero-container">
+    <div class="hero-text" data-aos="fade-right">
+      <p class="hero-greet">Hello, I'm</p>
+      <h1 class="hero-name">ASHWIN</h1>
+      <h2 class="hero-role">
+        <span class="typed-text" id="typedRole"></span><span class="cursor-blink">|</span>
+      </h2>
+      <p class="hero-desc">I build intelligent AI systems and premium full-stack web experiences — turning ideas into products that think, look, and feel exceptional.</p>
+      <div class="hero-buttons">
+        <a href="https://docs.google.com/document/d/1MXWJUClK3GWYvSk9Dn79zI7w2QoUrv65jXqbpeMFjvM/edit?usp=drivesdk" target="_blank" rel="noopener" class="btn btn-primary magnetic">
+          <i class="fa-solid fa-download"></i> Download Resume
+        </a>
+        <a href="#contact" class="btn btn-outline magnetic">
+          <i class="fa-solid fa-paper-plane"></i> Hire Me
+        </a>
+      </div>
+      <div class="hero-socials">
+        <a href="https://www.linkedin.com/in/ashwin-ashwin-2181323a1" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="https://github.com/aashwxn" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="mailto:aashwxn@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+        <a href="https://x.com/aashwxn" target="_blank" rel="noopener" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+        <a href="https://t.me/aashwxn" target="_blank" rel="noopener" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+      </div>
+    </div>
+
+    <div class="hero-image-wrap" data-aos="fade-left">
+      <div class="hero-photo-frame tilt-target" id="heroPhoto">
+        <div class="photo-glow"></div>
+        <div class="photo-ring"></div>
+        <img src="assets/images/profile.png" alt="Ashwin - AI and Full Stack Developer" class="hero-photo" id="heroPhotoImg" />
+        <div class="photo-reflection"></div>
+        <canvas class="photo-particles" id="photoParticles"></canvas>
+      </div>
+      <div class="floating-badge badge-1"><i class="fa-solid fa-brain"></i> AI Developer</div>
+      <div class="floating-badge badge-2"><i class="fa-solid fa-code"></i> Full Stack</div>
+      <div class="floating-badge badge-3"><i class="fa-solid fa-robot"></i> ML Engineer</div>
+    </div>
+  </div>
+  <div class="scroll-down">
+    <span>Scroll</span>
+    <div class="mouse-icon"><div class="wheel"></div></div>
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section id="about" class="section about-section">
+  <div class="section-header" data-aos="fade-up">
+    <span class="section-tag">Get To Know Me</span>
+    <h2 class="section-title">About Me</h2>
+  </div>
+  <div class="about-container">
+    <div class="about-photo" data-aos="fade-right">
+      <div class="about-photo-frame tilt-target">
+        <img src="assets/images/profile.png" alt="Ashwin portrait" />
+        <div class="about-photo-border"></div>
+      </div>
+      <div class="exp-tag glass"><strong>2+ yrs</strong><span>Self-driven building</span></div>
+    </div>
+    <div class="about-text" data-aos="fade-left">
+      <p class="about-lead">Hello, I'm <span class="highlight">Ashwin</span>.</p>
+      <p>I am a passionate AI &amp; Full Stack Developer currently pursuing B.E CSE Artificial Intelligence &amp; Machine Learning. I love building AI Applications, Web Applications, Automation Systems and Modern UI.</p>
+      <p>I enjoy turning complex problems into clean, intelligent, and beautifully engineered products — blending machine learning with thoughtful design and solid engineering.</p>
+
+      <div class="about-info-grid">
+        <div class="info-item"><i class="fa-solid fa-envelope"></i><div><span>Email</span><p>aashwxn@gmail.com</p></div></div>
+        <div class="info-item"><i class="fa-solid fa-phone"></i><div><span>Phone</span><p>+91 637-4149-107</p></div></div>
+        <div class="info-item"><i class="fa-solid fa-location-dot"></i><div><span>Location</span><p>Tamil Nadu, India</p></div></div>
+        <div class="info-item"><i class="fa-solid fa-graduation-cap"></i><div><span>Degree</span><p>B.E CSE (AI &amp; ML)</p></div></div>
+      </div>
+
+      <a href="https://docs.google.com/document/d/1MXWJUClK3GWYvSk9Dn79zI7w2QoUrv65jXqbpeMFjvM/edit?usp=drivesdk" target="_blank" rel="noopener" class="btn btn-primary magnetic"><i class="fa-solid fa-file-arrow-down"></i> Resume</a>
+
+      <div class="about-counters">
+        <div class="counter-box glass"><h3 class="counter" data-target="8">0</h3><p>Projects</p></div>
+        <div class="counter-box glass"><h3 class="counter" data-target="2">0</h3><p>Years Experience</p></div>
+        <div class="counter-box glass"><h3 class="counter" data-target="6">0</h3><p>Happy Clients</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= EDUCATION ================= -->
+<section id="education" class="section education-section">
+  <div class="section-header" data-aos="fade-up">
+    <span class="section-tag">Academic Journey</span>
+    <h2 class="section-title">My Education</h2>
+  </div>
+  <div class="education-grid">
+    <div class="edu-card glass" data-aos="fade-up" data-aos-delay="100">
+      <div class="edu-img"><img src="assets/images/college.jpg" alt="Adhiparasakthi Engineering College" /><span class="edu-status status-progress">Pursuing</span></div>
+      <div class="edu-body">
+        <h3>Adhiparasakthi Engineering College <small>(Autonomous)</small></h3>
+        <p class="edu-degree">Bachelor of Engineering — Artificial Intelligence and Machine Learning</p>
+        <p class="edu-years"><i class="fa-solid fa-calendar"></i> 2024 - 2028</p>
+      </div>
+    </div>
+    <div class="edu-card glass" data-aos="fade-up" data-aos-delay="250">
+      <div class="edu-img"><img src="assets/images/school.jpg" alt="SKV International School" /><span class="edu-status status-done">Completed</span></div>
+      <div class="edu-body">
+        <h3>SKV International School</h3>
+        <p class="edu-degree">Higher Secondary Education</p>
+        <p class="edu-years"><i class="fa-solid fa-calendar"></i> 2022 - 2024</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SKILLS ================= -->
+<section id="skills" class="section skills-section">
+  <div class="section-header" data-aos="fade-up">
+    <span class="section-tag">What I Work With</span>
+    <h2 class="section-title">Skills &amp; Technologies</h2>
+  </div>
+  <div class="skills-grid" id="skillsGrid">
+    <!-- populated also enhanced via JS classes, static markup below -->
+    <div class="skill-card glass" data-aos="zoom-in" data-aos-delay="0"><i class="fa-brands fa-html5"></i><span>HTML</span></div>
+    <div class="skill-card glass" data-aos="zoom-in" data-aos-delay="30"><i class="fa-brands fa-css3-alt"></i><span>CSS</span></div>
+    <div class="skill-card glass" data-aos="zoom-in" data-aos-delay="60"><i class="fa-brands fa-js"></i><span>JavaScript</span></div>
+    <div class="skill-card glass" data-aos="zoom-in" data-aos-delay="90"><i class="fa-brands fa-react"></i><span>React</span></div>
+    <div class="skill-card glass" data-aos="zoom-in" data-aos-delay="120"><i class="fa-brands fa-node-js"></i><span>Node.js</span></div>
+    <div class="skill-card glass" data-aos="zoom-in" data-aos-delay="150"><i class="fa-solid fa-server"></i><span>Express</span></div>
+    <div class="skill-card glass" data-aos="zoom-in" data-aos-delay="180"><i class="fa-solid fa-leaf"></i><span>MongoDB</span></div>
+    <div class="skill-card glass" data-aos="zoom-in" data-aos-delay="210"><i class="fa-solid fa-database"></i><span>MySQL</span></div>
+    <div class="skill-card glass" data-aos="zoom-in" data-aos-delay="0"><i class="fa-brands fa-python"></i><span>Python</span></div>
+    <div class="skill-card glass" data-aos="zoom-in" data-aos-delay="30"><i class="fa-brands fa-java"></i><span>Java</span></div>
+    <div class="skill-card glass" data-aos="zoom-in" data-aos-delay="60"><i class="fa-solid fa-c"></i><span>C</span></div>
+    <div class="skill-card glass" data-aos="zoom-in" data-aos-delay="90"><i class="fa-solid fa-plus"></i><span>C++</span></div>
+    <div class="skill-card glass" data-aos="zoom-in" data-aos-delay="120"><i class="fa-brands fa-git-alt"></i><span>Git</span></div>
+    <div class="skill-card glass" data-aos="zoom-in" data-aos-delay="150"><i class="fa-brands fa-github"></i><span>GitHub</span></div>
+    <div class="skill-card glass" data-aos="zoom-in" data-aos-delay="180"><i class="fa-solid fa-code"></i><span>VS Code</span></div>
+    <div class="skill-card glass" data-aos="zoom-in" data-aos-delay="210"><i class="fa-solid fa-fire"></i><span>Firebase</span></div>
+    <div class="skill-card glass" data-aos="zoom-in" data-aos-delay="0"><i class="fa-brands fa-flutter"></i><span>Flutter</span></div>
+    <div class="skill-card glass" data-aos="zoom-in" data-aos-delay="30"><i class="fa-solid fa-brain"></i><span>AI</span></div>
+    <div class="skill-card glass" data-aos="zoom-in" data-aos-delay="60"><i class="fa-solid fa-robot"></i><span>Machine Learning</span></div>
+    <div class="skill-card glass" data-aos="zoom-in" data-aos-delay="90"><i class="fa-solid fa-network-wired"></i><span>Deep Learning</span></div>
+    <div class="skill-card glass" data-aos="zoom-in" data-aos-delay="120"><i class="fa-solid fa-eye"></i><span>OpenCV</span></div>
+    <div class="skill-card glass" data-aos="zoom-in" data-aos-delay="150"><i class="fa-solid fa-diagram-project"></i><span>TensorFlow</span></div>
+    <div class="skill-card glass" data-aos="zoom-in" data-aos-delay="180"><i class="fa-solid fa-fire-flame-curved"></i><span>PyTorch</span></div>
+    <div class="skill-card glass" data-aos="zoom-in" data-aos-delay="210"><i class="fa-solid fa-bolt"></i><span>Groq API</span></div>
+    <div class="skill-card glass" data-aos="zoom-in" data-aos-delay="240"><i class="fa-solid fa-cloud"></i><span>REST API</span></div>
+  </div>
+</section>
+
+<!-- ================= PROJECTS ================= -->
+<section id="projects" class="section projects-section">
+  <div class="section-header" data-aos="fade-up">
+    <span class="section-tag">My Work</span>
+    <h2 class="section-title">Projects Made</h2>
+  </div>
+  <div class="projects-grid" id="projectsGrid">
+
+    <div class="project-card tilt-target" data-aos="fade-up" data-aos-delay="0">
+      <div class="project-img"><img src="assets/images/projects/project1.jpg" alt="AI Study Assistant" loading="lazy" /></div>
+      <div class="project-body">
+        <h3>AI Study Assistant</h3>
+        <p>A conversational AI tutor that explains concepts, generates practice questions, and tracks learning progress.</p>
+        <div class="project-tech"><span>Python</span><span>Groq API</span><span>React</span></div>
+        <div class="project-actions">
+          <a href="#" class="btn-sm btn-view"><i class="fa-solid fa-eye"></i> View</a>
+          <a href="https://github.com/aashwxn" target="_blank" rel="noopener" class="btn-sm btn-github"><i class="fa-brands fa-github"></i> Code</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card tilt-target" data-aos="fade-up" data-aos-delay="80">
+      <div class="project-img"><img src="assets/images/projects/project2.jpg" alt="AI Code Assistant" loading="lazy" /></div>
+      <div class="project-body">
+        <h3>AI Code Assistant</h3>
+        <p>An intelligent coding companion that reviews code, suggests fixes, and explains logic in plain language.</p>
+        <div class="project-tech"><span>Node.js</span><span>OpenAI</span><span>JavaScript</span></div>
+        <div class="project-actions">
+          <a href="#" class="btn-sm btn-view"><i class="fa-solid fa-eye"></i> View</a>
+          <a href="https://github.com/aashwxn" target="_blank" rel="noopener" class="btn-sm btn-github"><i class="fa-brands fa-github"></i> Code</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card tilt-target" data-aos="fade-up" data-aos-delay="160">
+      <div class="project-img"><img src="assets/images/projects/project3.jpg" alt="Smart Classroom Automation" loading="lazy" /></div>
+      <div class="project-body">
+        <h3>Smart Classroom Automation</h3>
+        <p>IoT-driven classroom system automating attendance, lighting and equipment control for smart campuses.</p>
+        <div class="project-tech"><span>IoT</span><span>Python</span><span>Firebase</span></div>
+        <div class="project-actions">
+          <a href="#" class="btn-sm btn-view"><i class="fa-solid fa-eye"></i> View</a>
+          <a href="https://github.com/aashwxn" target="_blank" rel="noopener" class="btn-sm btn-github"><i class="fa-brands fa-github"></i> Code</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card tilt-target" data-aos="fade-up" data-aos-delay="0">
+      <div class="project-img"><img src="assets/images/projects/project4.jpg" alt="Student Management System" loading="lazy" /></div>
+      <div class="project-body">
+        <h3>Student Management System</h3>
+        <p>A full-stack platform for managing student records, grades, attendance and communication.</p>
+        <div class="project-tech"><span>MERN</span><span>MySQL</span><span>REST API</span></div>
+        <div class="project-actions">
+          <a href="#" class="btn-sm btn-view"><i class="fa-solid fa-eye"></i> View</a>
+          <a href="https://github.com/aashwxn" target="_blank" rel="noopener" class="btn-sm btn-github"><i class="fa-brands fa-github"></i> Code</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card tilt-target" data-aos="fade-up" data-aos-delay="80">
+      <div class="project-img"><img src="assets/images/projects/project5.jpg" alt="Portfolio Website" loading="lazy" /></div>
+      <div class="project-body">
+        <h3>Portfolio Website</h3>
+        <p>This very portfolio — a premium glassmorphic experience built with animation-first engineering.</p>
+        <div class="project-tech"><span>HTML/CSS/JS</span><span>GSAP</span><span>Three.js</span></div>
+        <div class="project-actions">
+          <a href="#home" class="btn-sm btn-view"><i class="fa-solid fa-eye"></i> View</a>
+          <a href="https://github.com/aashwxn" target="_blank" rel="noopener" class="btn-sm btn-github"><i class="fa-brands fa-github"></i> Code</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card tilt-target" data-aos="fade-up" data-aos-delay="160">
+      <div class="project-img"><img src="assets/images/projects/project6.jpg" alt="Resume Builder AI" loading="lazy" /></div>
+      <div class="project-body">
+        <h3>Resume Builder AI</h3>
+        <p>AI-assisted resume builder that tailors content and formatting based on target job descriptions.</p>
+        <div class="project-tech"><span>React</span><span>Groq API</span><span>Node.js</span></div>
+        <div class="project-actions">
+          <a href="#" class="btn-sm btn-view"><i class="fa-solid fa-eye"></i> View</a>
+          <a href="https://github.com/aashwxn" target="_blank" rel="noopener" class="btn-sm btn-github"><i class="fa-brands fa-github"></i> Code</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card tilt-target" data-aos="fade-up" data-aos-delay="0">
+      <div class="project-img"><img src="assets/images/projects/project7.jpg" alt="Face Attendance System" loading="lazy" /></div>
+      <div class="project-body">
+        <h3>Face Attendance System</h3>
+        <p>Real-time facial recognition attendance system built with computer vision for accuracy at scale.</p>
+        <div class="project-tech"><span>OpenCV</span><span>Python</span><span>TensorFlow</span></div>
+        <div class="project-actions">
+          <a href="#" class="btn-sm btn-view"><i class="fa-solid fa-eye"></i> View</a>
+          <a href="https://github.com/aashwxn" target="_blank" rel="noopener" class="btn-sm btn-github"><i class="fa-brands fa-github"></i> Code</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card tilt-target" data-aos="fade-up" data-aos-delay="80">
+      <div class="project-img"><img src="assets/images/projects/project8.jpg" alt="Code Battle Platform" loading="lazy" /></div>
+      <div class="project-body">
+        <h3>Code Battle Platform</h3>
+        <p>A competitive coding arena where developers battle in real time on algorithmic challenges.</p>
+        <div class="project-tech"><span>MERN</span><span>Socket.io</span><span>Judge0</span></div>
+        <div class="project-actions">
+          <a href="#" class="btn-sm btn-view"><i class="fa-solid fa-eye"></i> View</a>
+          <a href="https://github.com/aashwxn" target="_blank" rel="noopener" class="btn-sm btn-github"><i class="fa-brands fa-github"></i> Code</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= EXPERIENCE ================= -->
+<section id="experience" class="section experience-section">
+  <div class="section-header" data-aos="fade-up">
+    <span class="section-tag">My Journey</span>
+    <h2 class="section-title">Experience</h2>
+  </div>
+  <div class="timeline">
+    <div class="timeline-item" data-aos="fade-right">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content glass">
+        <span class="timeline-year">2024 — Present</span>
+        <h3>AI Full Stack Developer</h3>
+        <p class="timeline-org">Self Learning</p>
+        <p>Building end-to-end AI-powered applications, mastering full stack engineering through hands-on projects and continuous experimentation.</p>
+      </div>
+    </div>
+    <div class="timeline-item" data-aos="fade-left">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content glass">
+        <span class="timeline-year">2025 — Present</span>
+        <h3>Freelance Web Developer</h3>
+        <p class="timeline-org">Independent</p>
+        <p>Designing and developing modern, responsive websites and web applications for clients across different industries.</p>
+      </div>
+    </div>
+    <div class="timeline-item" data-aos="fade-right">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content glass">
+        <span class="timeline-year">2024</span>
+        <h3>AI Projects Developer</h3>
+        <p class="timeline-org">Personal Projects</p>
+        <p>Developed multiple AI-driven applications including automation tools, computer vision systems and intelligent assistants.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CERTIFICATES ================= -->
+<section id="certificates" class="section certificates-section">
+  <div class="section-header" data-aos="fade-up">
+    <span class="section-tag">Recognition</span>
+    <h2 class="section-title">Certificates</h2>
+  </div>
+  <div class="cert-slider-wrap" data-aos="fade-up">
+    <button class="cert-arrow cert-prev" id="certPrev" aria-label="Previous"><i class="fa-solid fa-chevron-left"></i></button>
+    <div class="cert-slider" id="certSlider">
+      <div class="cert-card glass"><i class="fa-solid fa-certificate"></i><h4>Certificate 01</h4><p>Machine Learning Fundamentals</p></div>
+      <div class="cert-card glass"><i class="fa-solid fa-certificate"></i><h4>Certificate 02</h4><p>Full Stack Web Development</p></div>
+      <div class="cert-card glass"><i class="fa-solid fa-certificate"></i><h4>Certificate 03</h4><p>Python for Data Science</p></div>
+      <div class="cert-card glass"><i class="fa-solid fa-certificate"></i><h4>Certificate 04</h4><p>Deep Learning Specialization</p></div>
+      <div class="cert-card glass"><i class="fa-solid fa-certificate"></i><h4>Certificate 05</h4><p>React &amp; Node.js Bootcamp</p></div>
+      <div class="cert-card glass"><i class="fa-solid fa-certificate"></i><h4>Certificate 06</h4><p>Computer Vision with OpenCV</p></div>
+      <div class="cert-card glass"><i class="fa-solid fa-certificate"></i><h4>Certificate 07</h4><p>Cloud &amp; Firebase Essentials</p></div>
+      <div class="cert-card glass"><i class="fa-solid fa-certificate"></i><h4>Certificate 08</h4><p>Hackathon Participation</p></div>
+    </div>
+    <button class="cert-arrow cert-next" id="certNext" aria-label="Next"><i class="fa-solid fa-chevron-right"></i></button>
+  </div>
+</section>
+
+<!-- ================= SERVICES ================= -->
+<section id="services" class="section services-section">
+  <div class="section-header" data-aos="fade-up">
+    <span class="section-tag">What I Offer</span>
+    <h2 class="section-title">Services</h2>
+  </div>
+  <div class="services-grid">
+    <div class="service-card glass" data-aos="fade-up" data-aos-delay="0"><i class="fa-solid fa-brain"></i><h3>AI Development</h3><p>Custom AI models, intelligent automation and LLM-powered applications tailored to your needs.</p></div>
+    <div class="service-card glass" data-aos="fade-up" data-aos-delay="80"><i class="fa-solid fa-code"></i><h3>Web Development</h3><p>Fast, responsive and scalable web applications built with modern technologies.</p></div>
+    <div class="service-card glass" data-aos="fade-up" data-aos-delay="160"><i class="fa-solid fa-mobile-screen"></i><h3>Mobile Apps</h3><p>Cross-platform mobile applications with smooth performance using Flutter.</p></div>
+    <div class="service-card glass" data-aos="fade-up" data-aos-delay="0"><i class="fa-solid fa-pen-ruler"></i><h3>UI/UX Design</h3><p>Beautiful, user-centered interfaces that balance aesthetics with usability.</p></div>
+    <div class="service-card glass" data-aos="fade-up" data-aos-delay="80"><i class="fa-solid fa-gears"></i><h3>Automation</h3><p>Workflow and process automation systems that save time and reduce manual work.</p></div>
+    <div class="service-card glass" data-aos="fade-up" data-aos-delay="160"><i class="fa-solid fa-plug"></i><h3>API Integration</h3><p>Seamless integration of third-party APIs and services into your applications.</p></div>
+  </div>
+</section>
+
+<!-- ================= ACHIEVEMENTS ================= -->
+<section id="achievements" class="section achievements-section">
+  <div class="section-header" data-aos="fade-up">
+    <span class="section-tag">By The Numbers</span>
+    <h2 class="section-title">Achievements</h2>
+  </div>
+  <div class="achieve-grid">
+    <div class="achieve-box glass" data-aos="zoom-in"><h3 class="counter" data-target="8">0</h3><p>Projects</p></div>
+    <div class="achieve-box glass" data-aos="zoom-in" data-aos-delay="100"><h3 class="counter" data-target="6">0</h3><p>Clients</p></div>
+    <div class="achieve-box glass" data-aos="zoom-in" data-aos-delay="200"><h3 class="counter" data-target="8">0</h3><p>Certificates</p></div>
+    <div class="achieve-box glass" data-aos="zoom-in" data-aos-delay="300"><h3 class="counter" data-target="3">0</h3><p>Hackathons</p></div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact" class="section contact-section">
+  <div class="section-header" data-aos="fade-up">
+    <span class="section-tag">Let's Talk</span>
+    <h2 class="section-title">Contact Me</h2>
+  </div>
+  <div class="contact-container glass" data-aos="fade-up">
+    <div class="contact-illustration">
+      <svg viewBox="0 0 400 400" class="contact-svg">
+        <defs>
+          <linearGradient id="contactGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#7c3aed"/>
+            <stop offset="100%" stop-color="#2563eb"/>
+          </linearGradient>
+        </defs>
+        <circle cx="200" cy="200" r="150" fill="url(#contactGrad)" opacity="0.15"/>
+        <circle cx="200" cy="200" r="100" fill="url(#contactGrad)" opacity="0.25" class="pulse-circle"/>
+        <circle cx="200" cy="200" r="55" fill="url(#contactGrad)" opacity="0.6"/>
+        <path d="M150 190 L200 220 L250 190" stroke="white" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="140" y="170" width="120" height="80" rx="12" stroke="white" stroke-width="4" fill="none"/>
+      </svg>
+      <p class="contact-note">Available for freelance work and full-time opportunities. Let's build something intelligent together.</p>
+      <div class="contact-details">
+        <p><i class="fa-solid fa-envelope"></i> aashwxn@gmail.com</p>
+        <p><i class="fa-solid fa-location-dot"></i> Tamil Nadu, India</p>
+      </div>
+    </div>
+    <form class="contact-form" id="contactForm">
+      <div class="form-group">
+        <input type="text" id="name" name="name" required placeholder=" " />
+        <label for="name">Your Name</label>
+      </div>
+      <div class="form-group">
+        <input type="email" id="email" name="email" required placeholder=" " />
+        <label for="email">Your Email</label>
+      </div>
+      <div class="form-group">
+        <input type="tel" id="phone" name="phone" placeholder=" " />
+        <label for="phone">Phone Number</label>
+      </div>
+      <div class="form-group">
+        <textarea id="message" name="message" rows="4" required placeholder=" "></textarea>
+        <label for="message">Your Message</label>
+      </div>
+      <button type="submit" class="btn btn-primary send-btn magnetic">
+        <span class="send-text">Send Message</span>
+        <i class="fa-solid fa-paper-plane"></i>
+      </button>
+      <p class="form-status" id="formStatus"></p>
+    </form>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-col">
+      <a href="#home" class="logo">Ashwin<span>.dev</span></a>
+      <p>AI &amp; Full Stack Developer building intelligent, beautifully engineered digital products.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul>
+        <li><i class="fa-solid fa-envelope"></i> aashwxn@gmail.com</li>
+        <li><i class="fa-solid fa-location-dot"></i> Tamil Nadu, India</li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Follow Me</h4>
+      <div class="footer-socials">
+        <a href="https://www.linkedin.com/in/ashwin-ashwin-2181323a1" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="https://github.com/aashwxn" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i></a>
+        <a href="mailto:aashwxn@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+        <a href="https://x.com/aashwxn" target="_blank" rel="noopener"><i class="fa-brands fa-x-twitter"></i></a>
+        <a href="https://t.me/aashwxn" target="_blank" rel="noopener"><i class="fa-brands fa-telegram"></i></a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; <span id="year"></span> Ashwin. All rights reserved.</p>
+  </div>
+</footer>
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+<!-- ================= LIBRARIES ================= -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.0.16/typed.umd.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/particles.js/2.0.0/particles.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/scrollreveal/4.0.9/scrollreveal.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bodymovin/5.12.2/lottie.min.js"></script>
+
+<!-- ================= APP SCRIPTS ================= -->
+<script src="js/cursor.js"></script>
+<script src="js/particles.js"></script>
+<script src="js/tilt.js"></script>
+<script src="js/animations.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
